@@ -1,0 +1,6 @@
+{
+  "name": "Release Studio",
+  "description": "Account-free Android project analyzer, code editor, AI error assistant, keystore signer, and APK/AAB release verifier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

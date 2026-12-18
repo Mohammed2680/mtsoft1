@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Release Studio</string>
+    <string name="workspace_title">Android Release Studio</string>
+    <string name="workspace_subtitle">No account required. Isolated workspace session.</string>
+    <string name="upload_zip_cta">Upload Project ZIP</string>
+    <string name="import_git_cta">Import from Git</string>
+    <string name="ai_firebase_notice">AI Error Assistant uses sample placeholder guidance because Firebase setup was declined. Real diagnostics, code editor, signing, verification, and exports run locally.</string>
+    <string name="signing_security_guarantee">Credentials stay in memory only. Never logged, stored, exported in backups, or sent to AI.</string>
+    <string name="build_worker_notice">Android devices cannot run Gradle/JDK/Flutter compilers locally. Export a build-ready CI bundle or connect your self-hosted isolated build worker endpoint.</string>
+</resources>
